@@ -3,7 +3,7 @@
 # Contributor: Vincent Bernardoff <vb at luminar dot eu dot org>
 
 pkgname=clingo
-pkgver=5.8.2
+pkgver=5.8.3
 pkgrel=1
 pkgdesc='Grounding tools for (disjunctive) logic programs'
 arch=('i686' 'x86_64')
@@ -13,7 +13,7 @@ depends=('lua' 'python')
 makedepends=('cmake' 're2c' 'git')
 conflicts=('clasp')
 source=("git+https://github.com/potassco/clingo#tag=v${pkgver}")
-sha256sums=('47c3676120ac94f5381faf073f6faabc4c21ac0bee2f86c8e5b31779c06aef7c')
+sha256sums=('fe8ab0589be31feee2be23247dd8d370d4281ee87b4d2fde4e739d730d2cb53a')
 
 build() {
   mkdir -p ${srcdir}/${pkgname}
